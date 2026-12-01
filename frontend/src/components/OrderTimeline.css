@@ -1,0 +1,56 @@
+.timeline-container {
+  display: flex;
+  justify-content: space-between;
+  margin: 30px 0;
+  position: relative;
+}
+
+.timeline-step {
+  text-align: center;
+  flex: 1;
+  position: relative;
+}
+
+.circle {
+  width: 45px;
+  height: 45px;
+  border-radius: 50%;
+  background: #ddd;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin: auto;
+  font-size: 22px;
+  transition: 0.3s;
+}
+
+.circle.active {
+  background: #0c831f;
+  color: white;
+  transform: scale(1.1);
+}
+
+.timeline-step p {
+  margin-top: 10px;
+  color: gray;
+  font-size: 14px;
+}
+
+.timeline-step .active-text {
+  color: #0c831f;
+  font-weight: bold;
+}
+
+.line {
+  height: 4px;
+  background: #ddd;
+  position: absolute;
+  top: 22px;
+  left: 55%;
+  width: 90%;
+  z-index: -1;
+}
+
+.active-line {
+  background: #0c831f;
+}

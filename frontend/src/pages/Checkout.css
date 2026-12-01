@@ -1,0 +1,299 @@
+.checkout-page{
+    max-width:1300px;
+    margin:35px auto;
+    padding:0 16px;
+
+    display:grid;
+    grid-template-columns:2fr 1fr;
+    gap:30px;
+}
+
+/* ================= Cards ================= */
+
+.checkout-left,
+.checkout-right{
+    background:white;
+    border-radius:20px;
+    padding:28px;
+    box-shadow:0 12px 30px rgba(0,0,0,.08);
+}
+
+/* ================= Title ================= */
+
+.checkout-title{
+    font-size:34px;
+    font-weight:800;
+    margin-bottom:30px;
+    color:#1f2937;
+}
+
+/* ================= Sections ================= */
+
+.checkout-card{
+    margin-bottom:30px;
+}
+
+.checkout-card h3{
+    margin-bottom:15px;
+    color:#111827;
+}
+
+/* ================= Address ================= */
+
+.checkout-card textarea{
+    width:100%;
+    min-height:130px;
+    padding:16px;
+
+    border:2px solid #e5e7eb;
+    border-radius:14px;
+
+    resize:none;
+    outline:none;
+
+    font-size:16px;
+
+    transition:.3s;
+}
+
+.checkout-card textarea:focus{
+    border-color:#0c831f;
+}
+
+/* ================= Delivery ================= */
+
+.delivery-box{
+    background:#eefcf2;
+    color:#0c831f;
+
+    padding:18px;
+
+    border-radius:14px;
+
+    font-weight:700;
+}
+
+/* ================= Payment ================= */
+
+.payment-option{
+    display:flex;
+    align-items:center;
+    gap:12px;
+
+    padding:15px;
+
+    border:2px solid #e5e7eb;
+    border-radius:12px;
+
+    margin-top:12px;
+
+    cursor:pointer;
+
+    transition:.3s;
+}
+
+.payment-option:hover{
+    border-color:#0c831f;
+    background:#f8fff9;
+}
+
+/* ================= Coupon ================= */
+
+.coupon-box{
+    display:flex;
+    gap:10px;
+    margin:20px 0;
+}
+
+.coupon-box input{
+    flex:1;
+
+    padding:12px;
+
+    border:1px solid #ddd;
+    border-radius:10px;
+
+    font-size:15px;
+}
+
+.coupon-box button{
+    background:#0c831f;
+    color:white;
+
+    border:none;
+
+    padding:12px 20px;
+
+    border-radius:10px;
+
+    cursor:pointer;
+
+    font-weight:700;
+
+    transition:.3s;
+}
+
+.coupon-box button:hover{
+    background:#086919;
+}
+
+/* ================= Summary ================= */
+
+.summary-item{
+    display:flex;
+    justify-content:space-between;
+    gap:12px;
+
+    margin-bottom:15px;
+}
+
+.summary-item span:first-child{
+    flex:1;
+    word-break:break-word;
+}
+
+.summary-item span:last-child{
+    white-space:nowrap;
+}
+
+.summary-total{
+    display:flex;
+    justify-content:space-between;
+
+    font-size:24px;
+    font-weight:800;
+
+    margin-top:25px;
+    padding-top:20px;
+
+    border-top:2px solid #eee;
+}
+
+/* ================= Pay Button ================= */
+
+.pay-btn{
+    width:100%;
+
+    margin-top:30px;
+
+    padding:18px;
+
+    border:none;
+    border-radius:14px;
+
+    background:#0c831f;
+
+    color:white;
+
+    font-size:18px;
+    font-weight:700;
+
+    cursor:pointer;
+
+    transition:.3s;
+}
+
+.pay-btn:hover{
+    background:#086919;
+    transform:translateY(-2px);
+}
+
+/* ================= Tablet ================= */
+
+@media(max-width:900px){
+
+.checkout-page{
+    grid-template-columns:1fr;
+    gap:20px;
+}
+
+.checkout-left,
+.checkout-right{
+    padding:22px;
+}
+
+.checkout-title{
+    font-size:28px;
+}
+
+.summary-total{
+    font-size:22px;
+}
+
+}
+
+/* ================= Mobile ================= */
+
+@media(max-width:480px){
+
+.checkout-page{
+    padding:0 12px;
+    margin:20px auto;
+}
+
+.checkout-left,
+.checkout-right{
+    padding:18px;
+    border-radius:16px;
+}
+
+.checkout-title{
+    font-size:24px;
+    margin-bottom:20px;
+}
+
+.checkout-card textarea{
+    min-height:100px;
+    font-size:15px;
+}
+
+.delivery-box{
+    padding:14px;
+    font-size:14px;
+}
+
+.payment-option{
+    padding:12px;
+    font-size:14px;
+}
+
+.summary-item{
+    font-size:14px;
+}
+
+.summary-total{
+    font-size:20px;
+}
+
+.pay-btn{
+    padding:16px;
+    font-size:16px;
+}
+
+.coupon-box{
+    flex-direction:column;
+}
+
+.coupon-box button{
+    width:100%;
+}
+
+}
+
+/* ================= Touch Devices ================= */
+
+@media (hover:none){
+
+.pay-btn:hover{
+    transform:none;
+}
+
+.payment-option:hover{
+    background:white;
+}
+
+.coupon-box button:hover{
+    background:#0c831f;
+}
+
+}

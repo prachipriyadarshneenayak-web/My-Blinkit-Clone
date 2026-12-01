@@ -1,0 +1,103 @@
+*{
+  margin:0;
+  padding:0;
+  box-sizing:border-box;
+}
+
+body{
+  font-family: Arial, sans-serif;
+  overflow-x:hidden;
+  background: #f8f8f8;
+}
+
+.container{
+  width:100%;
+  max-width:1280px;
+  margin:auto;
+  padding:0 16px;
+}
+
+body{
+  transition:0.3s;
+}
+
+body.dark{
+  background:#121212;
+  color:white;
+}
+
+body.dark .navbar{
+  background:#1f1f1f;
+  color:white;
+}
+
+body.dark .product-card,
+body.dark .cart-card,
+body.dark .order-card,
+body.dark .chart-card,
+body.dark .insight-card,
+body.dark .stat-box{
+  background:#1e1e1e;
+  color:white;
+}
+
+body.dark input{
+  background:#2b2b2b;
+  color:white;
+  border:1px solid #555;
+}
+
+body.dark table{
+  background:#1e1e1e;
+  color:white;
+}
+
+body.dark{
+  background:#111827;
+  color:white;
+}
+
+body.dark .admin-content{
+  background:#111827;
+}
+
+body.dark .admin-header{
+  background:#1f2937;
+}
+
+body.dark .stat-card{
+  background:#1f2937;
+  color:white;
+}
+
+body.dark .chart-card{
+  background:#1f2937;
+}
+
+body.dark input{
+  background:#374151;
+  color:white;
+}
+
+body.dark table {
+    background: #1f2937;
+    color: white;
+}
+
+body.dark th {
+    background: #0c831f;
+}
+
+body.dark td {
+    border-color: #374151;
+}
+
+body.dark select {
+    background: #374151;
+    color: white;
+}
+
+body.dark input {
+    background: #374151;
+    color: white;
+}

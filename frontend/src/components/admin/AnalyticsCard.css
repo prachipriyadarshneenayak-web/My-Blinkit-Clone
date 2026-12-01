@@ -1,0 +1,30 @@
+.analytics-grid{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(220px,1fr));
+    gap:20px;
+    margin-top:30px;
+}
+
+.analytics-card{
+    background:#fff;
+    padding:25px;
+    border-radius:12px;
+    box-shadow:0 3px 10px rgba(0,0,0,.08);
+    transition:.3s;
+}
+
+.analytics-card:hover{
+    transform:translateY(-5px);
+}
+
+.analytics-card h3{
+    color:#777;
+    font-size:16px;
+    margin-bottom:10px;
+}
+
+.analytics-card h2{
+    color:#0c831f;
+    font-size:30px;
+    font-weight:700;
+}

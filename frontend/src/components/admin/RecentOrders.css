@@ -1,0 +1,81 @@
+.recent-orders{
+  margin:35px;
+  background:white;
+  border-radius:22px;
+  padding:25px;
+  box-shadow:0 12px 30px rgba(0,0,0,.08);
+}
+
+.recent-header{
+  margin-bottom:20px;
+}
+
+.recent-header h2{
+  font-size:28px;
+  font-weight:800;
+}
+
+table{
+  width:100%;
+  border-collapse:collapse;
+}
+
+.recent-orders{
+    overflow-x:auto;
+}
+
+.recent-orders table{
+    min-width:700px;
+}
+
+th{
+  text-align:left;
+  padding:16px;
+  color:#666;
+  border-bottom:1px solid #eee;
+}
+
+td{
+  padding:18px 16px;
+  border-bottom:1px solid #f2f2f2;
+}
+
+.status{
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  padding: 8px 18px;
+  border-radius: 30px;
+  font-size: 13px;
+  font-weight: 700;
+  min-width: 140px;
+  white-space: nowrap;
+  color: #fff;
+}
+
+.status.pending{
+  background:#fef3c7;
+  color:#b45309;
+}
+
+.status.delivered{
+  background:#dcfce7;
+  color:#15803d;
+}
+
+.status.cancelled{
+  background:#fee2e2;
+  color:#dc2626;
+}
+
+.status.confirmed {
+  background: #007bff;
+}
+
+.status.packed {
+  background: purple;
+}
+
+.status.out-for-delivery {
+  background: #0c831f;
+}

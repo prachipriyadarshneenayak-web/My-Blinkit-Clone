@@ -1,0 +1,203 @@
+.register-page{
+min-height:calc(100vh - 84px);
+display:flex;
+justify-content:center;
+align-items:center;
+padding:40px 20px;
+
+background:
+radial-gradient(circle at top left,#d8ffe4,transparent 40%),
+radial-gradient(circle at bottom right,#fff7d6,transparent 35%),
+#f8fff8;
+}
+
+.register-card{
+width:1100px;
+background:white;
+border-radius:28px;
+display:grid;
+grid-template-columns:1fr 1fr;
+overflow:hidden;
+box-shadow:0 30px 70px rgba(0,0,0,.12);
+}
+
+.register-left{
+background:linear-gradient(
+135deg,
+#f4fff5,
+#fffde7
+);
+
+display:flex;
+justify-content:center;
+align-items:center;
+padding:50px;
+}
+
+.register-brand{
+text-align:center;
+}
+
+.brand-badge{
+display:inline-block;
+background:#0c831f;
+color:white;
+padding:10px 20px;
+border-radius:30px;
+font-weight:700;
+margin-bottom:25px;
+}
+
+.register-brand h1{
+font-size:72px;
+font-weight:900;
+color:black;
+margin:0;
+}
+
+.register-brand h1 span{
+color:#ffc107;
+}
+
+.register-brand h2{
+margin-top:15px;
+font-size:34px;
+}
+
+.register-brand p{
+margin:20px auto;
+max-width:400px;
+line-height:1.8;
+color:#666;
+}
+
+.register-brand img{
+width:340px;
+margin-top:25px;
+border-radius:20px;
+box-shadow:0 20px 45px rgba(0,0,0,.10);
+}
+
+.register-right{
+padding:60px;
+display:flex;
+flex-direction:column;
+justify-content:center;
+}
+
+.register-right h1{
+font-size:44px;
+margin-bottom:8px;
+}
+
+.subtitle{
+color:#777;
+margin-bottom:30px;
+}
+
+.register-input{
+width:100%;
+height:58px;
+padding:0 18px;
+border:2px solid #e5e7eb;
+border-radius:14px;
+font-size:16px;
+margin-bottom:18px;
+transition:.3s;
+}
+
+.register-input:focus{
+outline:none;
+border-color:#0c831f;
+box-shadow:0 0 0 5px rgba(12,131,31,.10);
+}
+
+.show-password{
+display:flex;
+align-items:center;
+gap:10px;
+margin-bottom:25px;
+cursor:pointer;
+}
+
+.register-btn{
+width:100%;
+height:58px;
+background:#0c831f;
+color:white;
+border:none;
+border-radius:14px;
+font-size:18px;
+font-weight:700;
+cursor:pointer;
+transition:.3s;
+}
+
+.register-btn:hover{
+background:#086919;
+}
+
+.divider{
+display:flex;
+align-items:center;
+margin:30px 0;
+}
+
+.divider::before,
+
+.divider::after{
+content:"";
+flex:1;
+height:1px;
+background:#ddd;
+}
+
+.divider span{
+padding:0 15px;
+color:#777;
+}
+
+.google-btn{
+height:56px;
+border:2px solid #ddd;
+background:white;
+border-radius:14px;
+font-size:16px;
+font-weight:700;
+cursor:pointer;
+transition:.3s;
+}
+
+.google-btn:hover{
+border-color:#0c831f;
+}
+
+.bottom-text{
+margin-top:25px;
+text-align:center;
+color:#666;
+}
+
+.bottom-text a{
+margin-left:8px;
+color:#0c831f;
+font-weight:700;
+text-decoration:none;
+
+}
+
+@media(max-width:900px){
+.register-card{
+grid-template-columns:1fr;
+max-width:520px;
+}
+
+.register-left{
+display:none;
+}
+
+.register-right{
+padding:35px;
+}
+
+}
